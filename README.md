@@ -1,11 +1,15 @@
-# Python Hello World
-This is my first GitHub project!
+# Python Web Scraper + Data Analysis
+This project scrapes job titles from a sample job board and analyzes the most common words.
 
 ## Features
-- Prints a greeting message
-- Demonstrates Python basics
+- Web scraping using BeautifulSoup
+- Data storage in CSV
+- Data analysis with Pandas
 
-## How to Run
-Run the file using:
-```bash
-python hello.py
+## Tech
+Python, Pandas, BeautifulSoup
+
+## Run
+1. Clone repo
+2. Install requirements
+3. Run `python scraper.py`
